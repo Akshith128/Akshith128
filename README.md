@@ -26,6 +26,9 @@ Platform for job search, resume upload, and admin management
 ### 🤖 Traffic Sign Classification
 Machine learning model for image classification  
 
+### 🔍 Memory Forensics Analysis
+Extracted system-level features using Volatility and prepared datasets for malware detection using deep learning.
+
 ---
 
 ## 🛠️ Tech Stack
