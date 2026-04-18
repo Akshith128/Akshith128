@@ -58,4 +58,5 @@ Machine learning model for image classification
 ---
 
 ## 📫 Connect With Me
-- Email: your-email-here
+- Email: akshithreddy8877@gmail.com
+
